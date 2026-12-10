@@ -414,3 +414,20 @@ body { background: var(--paper); }
 .venue-events{margin:12px 0 18px;color:#76695b;font:14px/1.5 'Cormorant Garamond',serif}
 .venue-events p{margin:5px 0}
 @media(max-width:560px){.venue-list{grid-template-columns:1fr}}
+
+
+/* Couple reveal: match the portrait image's native 2:3 ratio to avoid cropping. */
+.photo-scratch .scratch-frame {
+  width: min(86vw, 370px);
+  aspect-ratio: 2 / 3;
+}
+.photo-scratch .scratch-underlay,
+.photo-scratch .couple-photo,
+.photo-scratch .couple-photo img {
+  width: 100%;
+  height: 100%;
+}
+.photo-scratch .couple-photo img {
+  object-fit: contain;
+  object-position: center;
+}
