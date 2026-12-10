@@ -1,0 +1,41 @@
+GAGANJOT & GUNEET KAUR — WEDDING INVITATION ASSET GUIDE
+
+This project reuses the supplied reference wedding website design and existing media.
+Replace the files below with the final Gaganjot & Guneet Kaur media; keep the exact names.
+All event details, timings, ceremony headings and venue details for individual functions
+are contained in the event videos. The website does not add event-detail placeholders.
+
+VIDEOS (portrait 9:16 MP4 recommended):
+public/assets/opening-video.mp4             Opening / entry video
+public/assets/parents-details.mp4           Parents' details video
+public/assets/events/sagan.mp4              Event media 1 — Sagan slot (29 Jan)
+public/assets/events/haldi.mp4              Event media 2 — Haldi slot (30 Jan)
+public/assets/events/wedding-1.mp4           Event media 3 — Wedding slot (31 Jan)
+public/assets/events/wedding-2.mp4           Event media 4 — Wedding slot (31 Jan)
+
+IMAGES:
+public/assets/entry-image.jpg               Entry / envelope background
+public/assets/images/gk-monogram.png         Gaganjot & Guneet Kaur logo / monogram
+public/assets/images/couple-reveal.jpg       Couple photo revealed by scratch card
+
+MUSIC:
+public/assets/music/wedding-music.mp3        Background music
+
+VENUES (two unique venue cards only):
+Hotel Maharaja Palace — NH9, Rohtak, Haryana 124021
+The Romania — By-Pass, Delhi Road, Rohtak, Haryana 124021
+Google Maps links are configured in src/App.jsx.
+
+OTHER WEBSITE DETAILS:
+Wedding day: 31 January 2027
+Celebrations: 29–31 January 2027
+Best compliments: Dadke & Nanke
+RSVP: Bhamrah Family — 9910779392 / 7678625141
+
+The four event videos above are initially populated using the existing supplied videos,
+renamed/copied into the new filenames. Replace them whenever the final videos are ready.
+
+RUN LOCALLY:
+1. npm install
+2. npm run dev
+3. npm run build
