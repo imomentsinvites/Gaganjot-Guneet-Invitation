@@ -11,6 +11,7 @@ const EVENTS = [
   // shown inside each supplied video.
   { id: 'sagan', title: 'Sagan', file: 'sagan.mp4' },
   { id: 'haldi', title: 'Haldi', file: 'haldi.mp4' },
+  { id: 'jaggo', title: 'Jaggo', file: 'jaggo.mp4' },
   { id: 'wedding-1', title: 'Wedding-1', file: 'wedding-1.mp4' },
   { id: 'wedding-2', title: 'Wedding-2', file: 'wedding-2.mp4' },
 ];
