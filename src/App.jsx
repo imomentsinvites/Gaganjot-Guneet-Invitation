@@ -465,8 +465,7 @@ function WithLove() {
   return <section className="with-love-section paper-section" id="with-love">
     <div className="with-love-card"><h2>With Love</h2><p className="compliments-kicker">WITH BEST COMPLIMENTS</p><div className="with-love-divider">✧</div>
       <div className="compliments-list">
-        <span>Dadke</span>
-        <span>Nanke</span>
+        <span>Dadke & Nanke</span>
       </div>
     </div>
   </section>;
