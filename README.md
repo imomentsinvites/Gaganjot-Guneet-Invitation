@@ -1,4 +1,4 @@
-# Samkit & Tarushi — Wedding Invitation
+# Gaganjot & Guneet — Wedding Invitation
 
 A React + Vite wedding invitation website recreated around the supplied mobile reference recording. It includes a preloader, illustrated envelope entry, portrait opening video, parents' video section, countdown, scratch-to-reveal couple photo with celebratory bursts, four event videos in the requested order, and a WhatsApp RSVP form.
 
