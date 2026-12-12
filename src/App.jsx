@@ -119,7 +119,7 @@ function Preloader({ onReady, audioRef }) {
   return <div className="preloader">
     <div className="preloader-mark"><img src={`${BASE}images/gk-monogram.png`} alt="GK monogram"/></div>
     <p className="preloader-kicker">A WEDDING CELEBRATION</p>
-    <h1>Gaganjot Singh <em>&</em> Guneet Kaur</h1>
+    <h1 className="couple-name couple-name-preloader"><span>Gaganjot Singh</span> <em>&</em> <span>Guneet Kaur</span></h1>
     <p className="preloader-caption">A new chapter begins</p>
     <div className="load-track"><span style={{ width: `${progress}%` }}/></div>
     <small>{progress === 100 ? 'Your invitation is ready' : 'Preparing your invitation…'}</small>
@@ -488,7 +488,7 @@ export default function App() {
       <VenueSection/>
       <WithLove/>
       <RSVPContacts/>
-      <footer className="site-footer"><img src={`${BASE}images/gk-monogram.png`} alt="GK monogram"/><p>With love & blessings</p><h2>Gaganjot Singh <i>&</i> Guneet Kaur</h2><small>29 – 31 JANUARY 2027</small></footer>
+      <footer className="site-footer"><img src={`${BASE}images/gk-monogram.png`} alt="GK monogram"/><p>With love & blessings</p><h2 className="couple-name couple-name-footer"><span>Gaganjot Singh</span> <i>&</i> <span>Guneet Kaur</span></h2><small>29 – 31 JANUARY 2027</small></footer>
     </>}
   </main>;
 }

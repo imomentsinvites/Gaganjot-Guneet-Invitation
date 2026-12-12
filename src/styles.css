@@ -431,3 +431,30 @@ body { background: var(--paper); }
   object-fit: contain;
   object-position: center;
 }
+
+
+/* Keep the couple's names balanced and intentional on narrow mobile screens. */
+@media (max-width: 560px) {
+  .couple-name-preloader,
+  .couple-name-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.02;
+    white-space: normal;
+  }
+  .couple-name-preloader {
+    font-size: clamp(35px, 10vw, 44px);
+  }
+  .couple-name-footer {
+    font-size: clamp(36px, 10vw, 42px);
+    margin: 4px 0 10px;
+  }
+  .couple-name-preloader em,
+  .couple-name-footer i {
+    display: block;
+    line-height: .8;
+    margin: 2px 0;
+  }
+}
