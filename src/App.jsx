@@ -119,7 +119,7 @@ function Preloader({ onReady, audioRef }) {
   return <div className="preloader">
     <div className="preloader-mark"><img src={`${BASE}images/gk-monogram.png`} alt="GK monogram"/></div>
     <p className="preloader-kicker">A WEDDING CELEBRATION</p>
-    <h1>Gaganjot <em>&</em> Guneet Kaur</h1>
+    <h1>Gaganjot Singh <em>&</em> Guneet Kaur</h1>
     <p className="preloader-caption">A new chapter begins</p>
     <div className="load-track"><span style={{ width: `${progress}%` }}/></div>
     <small>{progress === 100 ? 'Your invitation is ready' : 'Preparing your invitation…'}</small>
@@ -399,7 +399,7 @@ function Countdown() {
     <div className="countdown-divider" aria-hidden="true"><span>✧</span></div>
     <ScratchCard kind="date" heading="" subtitle="" onReveal={() => setDateRevealed(true)}>
       <div className="date-reveal">
-        <small>SAVE THE DATE</small><strong>31st January 2027</strong><span>Gaganjot &amp; Guneet Kaur</span>
+        <small>SAVE THE DATE</small><strong>31st January 2027</strong><span>Gaganjot Singh &amp; Guneet Kaur</span>
       </div>
     </ScratchCard>
     {dateRevealed && <div className="countdown-grid countdown-below">{values.map((v,i)=><div key={i}><strong>{String(v).padStart(2,'0')}</strong><span>{['DAYS','HOURS','MINUTES','SECONDS'][i]}</span></div>)}</div>}
@@ -440,7 +440,7 @@ function RSVP() {
   const [secondaryUrl,setSecondaryUrl]=useState('');
   const submit=e=>{
     e.preventDefault();
-    const body=[`Wedding RSVP — Gaganjot & Guneet Kaur`,`Name: ${name}`,`Phone: ${phone}`,`Guests: ${guests}`,`Attendance: ${attendance}`,`Message: ${message||'—'}`].join('\n');
+    const body=[`Wedding RSVP — Gaganjot Singh & Guneet Kaur`,`Name: ${name}`,`Phone: ${phone}`,`Guests: ${guests}`,`Attendance: ${attendance}`,`Message: ${message||'—'}`].join('\n');
     const urls=RSVP_CONTACTS.map(c=>`https://wa.me/${c.wa}?text=${encodeURIComponent(body)}`);
     setSecondaryUrl(urls[1]);
     setSubmitted(true);
@@ -505,7 +505,7 @@ export default function App() {
       <ParentsSection/>
       <Countdown/>
       <ScratchCard kind="photo" heading="Something to cherish" subtitle="Scratch to uncover a favourite moment.">
-        <div className="couple-photo"><img src={`${BASE}images/couple-reveal.jpg`} alt="Gaganjot and Guneet Kaur"/></div>
+        <div className="couple-photo"><img src={`${BASE}images/couple-reveal.jpg`} alt="Gaganjot Singh and Guneet Kaur"/></div>
       </ScratchCard>
       <section className="events-section" id="events"><div className="section-heading"><p className="eyebrow">THE CELEBRATIONS</p><h2>Join Us For The Festivities</h2><span className="heading-flourish">✧　❀　✧</span></div>
         {EVENTS.map(event=><article className="event-block" key={event.id} aria-label={`${event.title} video`}>
@@ -516,7 +516,7 @@ export default function App() {
       <WithLove/>
       <RSVPContacts/>
       <RSVP/>
-      <footer className="site-footer"><img src={`${BASE}images/gk-monogram.png`} alt="GK monogram"/><p>With love & blessings</p><h2>Gaganjot <i>&</i> Guneet Kaur</h2><small>29 – 31 JANUARY 2027</small></footer>
+      <footer className="site-footer"><img src={`${BASE}images/gk-monogram.png`} alt="GK monogram"/><p>With love & blessings</p><h2>Gaganjot Singh <i>&</i> Guneet Kaur</h2><small>29 – 31 JANUARY 2027</small></footer>
     </>}
   </main>;
 }
