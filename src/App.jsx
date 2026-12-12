@@ -434,33 +434,6 @@ function RSVPContacts() {
   </section>;
 }
 
-function RSVP() {
-  const [name,setName]=useState(''),[phone,setPhone]=useState(''),[guests,setGuests]=useState('1'),[attendance,setAttendance]=useState('Joyfully accepting'),[message,setMessage]=useState('');
-  const [submitted,setSubmitted]=useState(false);
-  const [secondaryUrl,setSecondaryUrl]=useState('');
-  const submit=e=>{
-    e.preventDefault();
-    const body=[`Wedding RSVP — Gaganjot Singh & Guneet Kaur`,`Name: ${name}`,`Phone: ${phone}`,`Guests: ${guests}`,`Attendance: ${attendance}`,`Message: ${message||'—'}`].join('\n');
-    const urls=RSVP_CONTACTS.map(c=>`https://wa.me/${c.wa}?text=${encodeURIComponent(body)}`);
-    setSecondaryUrl(urls[1]);
-    setSubmitted(true);
-    window.open(urls[0],'_blank','noopener,noreferrer');
-  };
-  return <section className="rsvp-section paper-section" id="rsvp">
-    <p className="eyebrow">JOIN THE CELEBRATION</p><h2>Confirm Your Attendance</h2>
-    <p className="rsvp-intro">Kindly RSVP and let us know if you can join us.</p>
-    <form onSubmit={submit} className="rsvp-form">
-      <label>Your name<input value={name} onChange={e=>setName(e.target.value)} placeholder="Enter your name" required maxLength={80}/></label>
-      <label>Phone number<input type="tel" inputMode="numeric" pattern="[0-9+() -]{8,18}" value={phone} onChange={e=>setPhone(e.target.value)} placeholder="Your contact number" required/></label>
-      <label>Number of guests<select value={guests} onChange={e=>setGuests(e.target.value)}>{Array.from({length:10},(_,i)=><option key={i+1} value={String(i+1)}>{i+1}</option>)}</select></label>
-      <label>Will you be joining us?<select value={attendance} onChange={e=>setAttendance(e.target.value)}><option>Joyfully accepting</option><option>Regretfully declining</option><option>Yet to confirm</option></select></label>
-      <label>A little message (optional)<textarea rows="3" value={message} onChange={e=>setMessage(e.target.value)} placeholder="Send your wishes..."/></label>
-      <button className="rsvp-submit" type="submit">SEND RSVP ON WHATSAPP</button>
-    </form>
-    {submitted&&<div className="rsvp-followup"><p>To share your RSVP with the second family contact as well:</p><a href={secondaryUrl} target="_blank" rel="noreferrer">MESSAGE SECOND RSVP CONTACT ↗</a></div>}
-  </section>;
-}
-
 function WithLove() {
   return <section className="with-love-section paper-section" id="with-love">
     <div className="with-love-card"><h2>With Love</h2><p className="compliments-kicker">WITH BEST COMPLIMENTS</p><div className="with-love-divider">✧</div>
@@ -515,7 +488,6 @@ export default function App() {
       <VenueSection/>
       <WithLove/>
       <RSVPContacts/>
-      <RSVP/>
       <footer className="site-footer"><img src={`${BASE}images/gk-monogram.png`} alt="GK monogram"/><p>With love & blessings</p><h2>Gaganjot Singh <i>&</i> Guneet Kaur</h2><small>29 – 31 JANUARY 2027</small></footer>
     </>}
   </main>;
